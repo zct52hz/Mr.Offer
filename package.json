@@ -1,0 +1,10 @@
+{
+  "name": "mr-offer-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local-only job search interaction demo",
+  "scripts": {
+    "start": "node server.cjs",
+    "check": "node --check dist/client-parse.js && node --check dist/client-ai.js && node --check dist/default-resume.js && node --check dist/discovery.js && node --check dist/match.js && node --check dist/app.js && node --check dist/studio.js && node --check dist/entries.js && node --check dist/canvas-editor.js && node --check dist/editor-enhancements.js && node --check api-server.cjs && node --check server.cjs"
+  }
+}
